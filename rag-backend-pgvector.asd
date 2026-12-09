@@ -1,7 +1,7 @@
 (defsystem "rag-backend-pgvector"
   :version "0.1.0"
   :description "pgvector ANN store for rag-protocol (cosine <=>, text vector wire)"
-  :author "egao1980"
+  :author "Nikolai Matiushev"
   :license "MIT"
   :depends-on ("rag-protocol" "sql-protocol")
   :properties
