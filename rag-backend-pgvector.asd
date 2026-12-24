@@ -15,7 +15,7 @@
   :in-order-to ((test-op (test-op "rag-backend-pgvector/tests"))))
 
 (defsystem "rag-backend-pgvector/tests"
-  :depends-on ("rag-backend-pgvector" "sql-backend-postgres" "rove")
+  :depends-on ("rag-backend-pgvector" "sql-backend-postgres" (:version "rove" "0.15.1") (:version "rove-fixtures" "0.1.2"))
   :pathname "tests"
   :serial t
   :components ((:file "package")
